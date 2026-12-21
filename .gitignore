@@ -1,0 +1,12 @@
+# SQLite database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Mail authorisation code (kept outside public_html)
+send_email/mail_code.txt
+
+# OS / editor files
+Thumbs.db
+.DS_Store
+node_modules/
